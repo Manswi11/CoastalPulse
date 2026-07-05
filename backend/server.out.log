@@ -1,0 +1,15 @@
+
+> pro0039-backend@1.0.0 dev
+> node src/server.js
+
+Backend listening on http://localhost:4000
+executed query {
+  text: 'SELECT id FROM users WHERE lower(email)=lower($1) LIMIT 1',
+  duration: 45,
+  rows: 1
+}
+executed query {
+  text: 'SELECT * FROM users WHERE lower(email)=lower($1) ORDER BY id DESC LIMIT 1',
+  duration: 157,
+  rows: 1
+}
